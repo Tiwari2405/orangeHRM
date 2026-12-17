@@ -1,0 +1,36 @@
+[
+{
+    "testCaseName" : "with valid credentials",
+    "userName" : "Admin",
+    "passWord" : "admin123",
+    "status" : "valid"
+},
+
+{
+    "testCaseName" : "with valid email and invalid password",
+    "userName" : "Admin",
+    "passWord" : "dsjcidc",
+    "status" : "invalid"
+},
+
+{
+    "testCaseName" : "with invalid email and valid password",
+    "userName" : "Adminxyz",
+    "passWord" : "admin123",
+    "status" : "invalid"
+},
+
+{
+    "testCaseName" : "with invalid email and invalid password",
+    "userName" : "Adminxyz",
+    "passWord" : "hduediyx",
+    "status" : "invalid"
+},
+
+{
+    "testCaseName" : "with empty fields",
+    "userName" : "",
+    "passWord" : "",
+    "status" : "invalid Required field"
+}
+]
