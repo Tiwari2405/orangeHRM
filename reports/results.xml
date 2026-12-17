@@ -1,14 +1,6 @@
-<testsuites id="" name="" tests="5" failures="0" skipped="0" errors="0" time="22.330955999999997">
-<testsuite name="loginDataDriven.spec.ts" timestamp="2026-12-17T11:58:23.720Z" hostname="chromium" tests="5" failures="0" skipped="0" time="51.639" errors="0">
-<testcase name="Verify login with valid credentials [row 1] @datadriven @master @web" classname="loginDataDriven.spec.ts" time="9.887">
-</testcase>
-<testcase name="Verify login with valid email and invalid password [row 2] @datadriven @master @web" classname="loginDataDriven.spec.ts" time="12.934">
-</testcase>
-<testcase name="Verify login with invalid email and valid password [row 3] @datadriven @master @web" classname="loginDataDriven.spec.ts" time="7.948">
-</testcase>
-<testcase name="Verify login with invalid email and invalid password [row 4] @datadriven @master @web" classname="loginDataDriven.spec.ts" time="7.822">
-</testcase>
-<testcase name="Verify login with empty fields [row 5] @datadriven @master @web" classname="loginDataDriven.spec.ts" time="13.048">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="19.681758000000002">
+<testsuite name="logout.spec.ts" timestamp="2026-12-17T13:18:53.633Z" hostname="chromium" tests="1" failures="0" skipped="0" time="18.75" errors="0">
+<testcase name="Verify logout @web @e2e" classname="logout.spec.ts" time="18.75">
 </testcase>
 </testsuite>
 </testsuites>

@@ -10,6 +10,7 @@ export class LoginPage{
     readonly forgotPassLink: Locator;
     readonly emptyFieldMsg: Locator;
     readonly invalidCredentialMsg: Locator;
+    readonly loginHeading: Locator;
     
     constructor(page: Page){
 
@@ -21,6 +22,7 @@ export class LoginPage{
         this.forgotPassLink = page.getByText("Forgot your password?");
         this.emptyFieldMsg = page.getByText("Required");
         this.invalidCredentialMsg = page.getByText("Invalid credentials");
+        this.loginHeading = page.locator("//h5[normalize-space()='Login']");
     }
 
     async isCompanyLogoVisible(): Promise<boolean>{
@@ -45,5 +47,9 @@ export class LoginPage{
 
     async getEmptyFiledValidationMsg(){
         return (await this.emptyFieldMsg.nth(0).innerText()).trim();
+    }
+
+    async isLoginHeadingPresent(){
+        return (await this.loginHeading.innerText()).trim();
     }
 }
